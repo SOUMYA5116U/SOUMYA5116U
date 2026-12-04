@@ -43,7 +43,4 @@
 <a href="https://www.leetcode.com/soumya_r_sahoo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="leetcode" height="30" width="40" /></a>
 <a href="https://twitter.com/soumya_r_sahooo" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="twitter" height="30" width="40" /></a>
 </p>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=SOUMYA5116U&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="top-langs" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=SOUMYA5116U&show_icons=true&locale=en&theme=tokyonight" alt="stats" /></p>
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=SOUMYA5116U&theme=tokyonight" alt="streak" /></p>
